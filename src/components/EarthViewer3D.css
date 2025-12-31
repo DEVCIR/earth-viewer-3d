@@ -1,0 +1,194 @@
+.earth-viewer-container {
+  width: 100vw;
+  height: 100vh;
+  background: #050505;
+  cursor: grab;
+  position: relative;
+  overflow: hidden;
+}
+
+.earth-viewer-container.grabbing {
+  cursor: grabbing;
+}
+
+.earth-viewer-container canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 2px;
+  z-index: 10;
+  background: #000;
+  font-size: 1.2rem;
+}
+
+.zoom-indicator {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 8px 16px;
+  border-radius: 6px;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+.controls-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 12px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 15px;
+  border-radius: 6px;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.control-item {
+  margin: 4px 0;
+  padding: 2px 0;
+}
+
+.earth-viewer-container {
+  width: 100vw;
+  height: 100vh;
+  background: #050505;
+  cursor: grab;
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.earth-viewer-container.grabbing {
+  cursor: grabbing;
+}
+
+.earth-viewer-container canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: none;
+}
+
+.loader {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 2px;
+  z-index: 10;
+  background: #000;
+  font-size: 1.2rem;
+}
+
+.error-message {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #ff6b6b;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-family: 'Segoe UI', sans-serif;
+  z-index: 11;
+  font-size: 0.9rem;
+}
+
+.zoom-indicator {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 8px 16px;
+  border-radius: 6px;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  z-index: 10;
+}
+
+.controls-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 12px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 15px;
+  border-radius: 6px;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 10;
+}
+
+.control-item {
+  margin: 4px 0;
+  padding: 2px 0;
+}
+
+/* Debug styles to check if container is rendering */
+.debug-border {
+  border: 2px solid red;
+}
+.earth-viewer-container {
+  width: 100%;
+  height: 100vh;
+  background: black;
+  overflow: hidden;
+  position: relative;
+  cursor: grab;
+}
+
+.earth-viewer-container:active {
+  cursor: grabbing;
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.loader {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 13px;
+  letter-spacing: 2px;
+  opacity: 0.8;
+}
